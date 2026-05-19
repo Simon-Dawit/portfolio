@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simon Dawit | Portfolio</title>
+  
+  <link href="./dist/output.css" rel="stylesheet">
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+  
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+
+  <style>
+    body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    .font-serif { font-family: 'Playfair Display', serif; }
+    
+    /* Smooth transition for dark/light mode toggle */
+    body, header, section, div, article {
+      transition: background-color 0.5s ease, color 0.5s ease, border-color 0.5s ease;
+    }
+
+    /* Scroll animation initial state hidden */
+    .scroll-reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+
+    /* Target state when element enters viewport */
+    .scroll-reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen">
+
+  <nav class="fixed top-0 w-full z-50 backdrop-blur-md bg-slate-950/80 border-b border-slate-800 p-4 transition-colors" id="navbar">
+    <div class="max-w-6xl mx-auto flex justify-between items-center">
+      <h1 class="text-2xl font-extrabold tracking-tighter bg-gradient-to-r from-blue-400 to-purple-500 bg-clip-text text-transparent animate__animated animate__fadeInLeft">
+        $!da.dev
+      </h1>
+      <div class="flex items-center space-x-6 md:space-x-8 font-medium">
+        <a href="#about" class="hover:text-blue-400 transition-colors">About</a>
+        <a href="#projects" class="hover:text-blue-400 transition-colors">Projects</a>
+        <a href="#skills" class="hover:text-blue-400 transition-colors">Skills</a>
+        <button id="theme-btn" class="p-2 rounded-full bg-slate-900 border border-slate-800 text-yellow-400 hover:scale-110 active:scale-95 transition-all">
+          🌙
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <header class="h-screen flex flex-col justify-center items-center text-center px-4 pt-16">
+    <div class="animate__animated animate__zoomIn">
+      <h1 class="text-5xl md:text-7xl font-extrabold mb-4 tracking-tight">
+        Simon Dawit Zerabiruk
+      </h1>
+      <h2 class="text-xl md:text-2xl text-slate-400 max-w-2xl mx-auto leading-relaxed font-light">
+        Aspiring <span class="text-blue-400 font-semibold">Full-Stack Software Engineer</span> | Tech Enthusiast | Creative Technologist
+      </h2>
+      <p class="text-sm md:text-md text-slate-500 mt-2 italic font-serif">
+        Blending Analytical Thinking with Artistic Exploration.
+      </p>
+      <div class="mt-8 flex gap-4 justify-center">
+        <a href="#projects" class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-xl font-bold transition-all transform hover:-translate-y-1 shadow-lg shadow-blue-500/20">
+          View Projects
+        </a>
+        <a href="mailto:simondawitz40@gmail.com" class="border border-slate-700 bg-slate-900/50 hover:bg-slate-900 text-slate-300 px-8 py-3 rounded-xl font-bold transition-all transform hover:-translate-y-1">
+          Get In Touch
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-4xl mx-auto px-6 pb-20 space-y-32">
+    
+    <section id="about" class="scroll-reveal">
+      <h2 class="text-2xl md:text-3xl font-bold mb-6 border-l-4 border-blue-500 pl-4">About Me</h2>
+      <div class="bg-slate-900/40 border border-slate-800/80 rounded-2xl p-6 md:p-8 backdrop-blur-sm shadow-xl">
+        <p class="leading-relaxed text-slate-300 space-y-4 text-base md:text-lg">
+          Simon Dawit is committed to ethical design and creative innovation. With a solid foundation in 
+          <span class="text-purple-400 font-semibold">Applied Mathematics</span> and a minor in 
+          <span class="text-purple-400 font-semibold">Computer Science</span>, he masterfully bridges technical logic with visual storytelling. 
+          Deeply inspired by inclusive digital tools for underserved communities, he focuses on building accessible, high-performance web systems.
+        </p>
+        <div class="mt-6 p-4 bg-blue-500/5 border border-blue-500/20 rounded-xl flex items-center gap-3">
+          <span class="text-xl">⚽</span>
+          <p class="text-sm text-slate-400 font-medium">When away from the keyboard, you can find him rooting intently for <span class="text-red-500 font-semibold">Manchester United</span>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="scroll-reveal">
+      <h2 class="text-2xl md:text-3xl font-bold mb-8 border-l-4 border-blue-500 pl-4">Projects</h2>
+      <div class="grid md:grid-cols-2 gap-6">
+        
+        <article class="group relative bg-slate-900/40 border border-slate-800/80 rounded-2xl p-6 shadow-xl hover:border-blue-500/50 transition-all duration-300 hover:-translate-y-2 flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-start mb-4">
+              <span class="text-2xl">📊</span>
+              <div class="flex gap-3 text-slate-400 group-hover:text-white transition-colors">
+  <a href=https://github.com/Simon-Dawit/for_portfolio target="_blank" class="hover:text-blue-400">
+    <span class="text-xs font-mono">Code ↗</span>
+  </a>
+  <a href="https://simon-dawit.github.io/for_portfolio/" target="_blank" class="hover:text-blue-400">
+    <span class="text-xs font-mono">Live ↗</span>
+  </a>
+</div>
+            </div>
+            <h3 class="text-xl font-bold mb-2 group-hover:text-blue-400 transition-colors">FinanceFlow</h3>
+            <p class="text-slate-400 text-sm leading-relaxed mb-6">A production-ready financial tracking application. Dynamically processes budgets, analytics, and clean UI workflows.</p>
+          </div>
+          <div class="flex gap-2">
+            <span class="text-xs font-mono bg-slate-950 border border-slate-800 px-3 py-1 rounded-full text-blue-300">JavaScript</span>
+            <span class="text-xs font-mono bg-slate-950 border border-slate-800 px-3 py-1 rounded-full text-blue-300">Tailwind</span>
+          </div>
+        </article>
+
+        <article class="group relative bg-slate-900/40 border border-slate-800/80 rounded-2xl p-6 shadow-xl hover:border-blue-500/50 transition-all duration-300 hover:-translate-y-2 flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-start mb-4">
+              <span class="text-2xl">🎵</span>
+              <div class="flex gap-3 text-slate-400 group-hover:text-white transition-colors">
+                <a href="#" class="hover:text-blue-400"><span class="text-xs font-mono">Code</span></a>
+                <a href="#" class="hover:text-blue-400"><span class="text-xs font-mono">Live</span></a>
+              </div>
+            </div>
+            <h3 class="text-xl font-bold mb-2 group-hover:text-blue-400 transition-colors">S!da Beats Hub</h3>
+            <p class="text-slate-400 text-sm leading-relaxed mb-6">A customized music catalog showcasing unique Afro-fusion, Amapiano, and UK Drill records with optimized sound interfaces.</p>
+          </div>
+          <div class="flex gap-2">
+            <span class="text-xs font-mono bg-slate-950 border border-slate-800 px-3 py-1 rounded-full text-purple-300">HTML5 Audio</span>
+            <span class="text-xs font-mono bg-slate-950 border border-slate-800 px-3 py-1 rounded-full text-purple-300">CSS Effects</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="skills" class="scroll-reveal">
+      <h2 class="text-2xl md:text-3xl font-bold mb-8 border-l-4 border-blue-500 pl-4">Technical Arsenal</h2>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <div class="p-4 bg-slate-900/60 border border-slate-800/60 rounded-xl text-center hover:scale-105 transition-transform">
+          <div class="text-2xl mb-2">💻</div>
+          <div class="font-semibold text-sm">Frontend</div>
+          <p class="text-xs text-slate-400 mt-1">JS, HTML5, CSS3</p>
+        </div>
+        <div class="p-4 bg-slate-900/60 border border-slate-800/60 rounded-xl text-center hover:scale-105 transition-transform">
+          <div class="text-2xl mb-2">📐</div>
+          <div class="font-semibold text-sm">Logic</div>
+          <p class="text-xs text-slate-400 mt-1">Applied Math</p>
+        </div>
+        <div class="p-4 bg-slate-900/60 border border-slate-800/60 rounded-xl text-center hover:scale-105 transition-transform">
+          <div class="text-2xl mb-2">🛠️</div>
+          <div class="font-semibold text-sm">Workflow</div>
+          <p class="text-xs text-slate-400 mt-1">Git, GitHub, Linux</p>
+        </div>
+        <div class="p-4 bg-slate-900/60 border border-slate-800/60 rounded-xl text-center hover:scale-105 transition-transform">
+          <div class="text-2xl mb-2">🎨</div>
+          <div class="font-semibold text-sm">UI/UX</div>
+          <p class="text-xs text-slate-400 mt-1">Responsive Design</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="py-12 text-center border-t border-slate-800 bg-slate-950">
+    <div class="flex justify-center gap-8 mb-6">
+      <a href="https://github.com/Simon-Dawit" target="_blank" class="text-slate-400 hover:text-white transition-all transform hover:scale-125 text-xl">🐙 GitHub</a>
+      <a href="mailto:simondawitz40@gmail.com" class="text-slate-400 hover:text-white transition-all transform hover:scale-125 text-xl">✉️ Email</a>
+    </div>
+    <p class="text-slate-500 text-sm">&copy; 2025 $!da. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // 1. DYNAMIC DARK/LIGHT MODE TOGGLE
+    const themeBtn = document.getElementById('theme-btn');
+    const body = document.body;
+    const navbar = document.getElementById('navbar');
+    
+    let isDark = true;
+
+    themeBtn.addEventListener('click', () => {
+      isDark = !isDark;
+      
+      if (!isDark) {
+        // Switch to Light Mode Colors
+        body.classList.remove('bg-slate-950', 'text-slate-100');
+        body.classList.add('bg-gray-50', 'text-slate-900');
+        navbar.classList.remove('bg-slate-950/80', 'border-slate-800');
+        navbar.classList.add('bg-white/80', 'border-gray-200');
+        
+        // Swap out project card/skills designs manually
+        document.querySelectorAll('article, #skills > div > div, #about > div').forEach(el => {
+          el.classList.remove('bg-slate-900/40', 'border-slate-800/80', 'bg-slate-900/60', 'border-slate-800/60');
+          el.classList.add('bg-white', 'border-gray-200', 'shadow-md');
+        });
+
+        themeBtn.innerText = '☀️';
+      } else {
+        // Switch Back to Dark Mode Colors
+        body.classList.remove('bg-gray-50', 'text-slate-900');
+        body.classList.add('bg-slate-950', 'text-slate-100');
+        navbar.classList.remove('bg-white/80', 'border-gray-200');
+        navbar.classList.add('bg-slate-950/80', 'border-slate-800');
+        
+        document.querySelectorAll('article, #skills > div > div, #about > div').forEach(el => {
+          el.classList.remove('bg-white', 'border-gray-200', 'shadow-md');
+          el.classList.add('bg-slate-900/40', 'border-slate-800/80');
+        });
+
+        themeBtn.innerText = '🌙';
+      }
+    });
+
+    // 2. SCROLL REVEAL ANIMATION MECHANISM (Intersection Observer API)
+    const sections = document.querySelectorAll('.scroll-reveal');
+
+    const observerOptions = {
+      root: null,         // Use the browser viewport
+      threshold: 0.15,    // Trigger when 15% of the element is visible
+      rootMargin: "0px"
+    };
+
+    const sectionObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          // Add active class to transition the item in smoothly
+          entry.target.classList.add('active');
+          // Unobserve so the animation only fires once
+          observer.unobserve(entry.target);
+        }
+      });
+    }, observerOptions);
+
+    sections.forEach(section => {
+      sectionObserver.observe(section);
+    });
+  </script>
+</body>
+</html>
